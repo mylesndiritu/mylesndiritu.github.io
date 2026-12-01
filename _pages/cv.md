@@ -11,5 +11,5 @@ redirect_from:
 
 Curriculum Vitae
 ======
-[Download CV (PDF)]({{ '/files/cv%20(3).pdf' | relative_url }})
+<a href="{{ '/files/cv%20(3).pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open CV (PDF, opens in a new tab)</a>
 
