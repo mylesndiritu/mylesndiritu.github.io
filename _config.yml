@@ -8,13 +8,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Hye Ryeon Jang"
+title                    : "Myles Ndiritu"
 title_separator          : "-"
-name                     : &name "Hye Ryeon Jang"
-description              : &description "Assistant Professor at Morehouse College"
-url                      : "https://hyeryeonjang.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : &name "Myles Ndiritu"
+description              : &description "PhD student of International Affairs at the University of Georgia"
+url                      : "https://mylesndiritu.github.io" # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "jjang52.github.io"
+repository               : "mylesndiritu/mylesndiritu.github.io"
 teaser                   : "bio-photo-2.jpg" # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -79,13 +79,13 @@ analytics:
 
 # Site Author
 author:
-  name             : "Hye Ryeon Jang"
-  avatar           : "frontpage_photo.jpg"
-  bio              : "Assistant Professor at Morehouse College"
-  location         : "Atlanta, GA"
+  name             : "Myles Ndiritu"
+  avatar           : "0_DSI_Headshots_-8 copy.jpg"
+  bio              : "PhD student of International Affairs at the University of Georgia"
+  location         : "Athens, GA"
   employer         :
   googlescholar    : 
-  email            : "hyeryeon.jang@morehouse.edu"
+  email            : "myles.ndiritu@uga.edu"
   uri              :
   bitbucket        :
   codepen          :
@@ -119,6 +119,11 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/teaching.md
+  - _pages/research.md
+  - _pages/hjlab.md
+  - _pages/about.html
+  - files/CV.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -171,8 +176,7 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
-    permalink: /:collection/:path/
+    output: false
 #  publications:
 #    output: true
 #    permalink: /:collection/:path/
