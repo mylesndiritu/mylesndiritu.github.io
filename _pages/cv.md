@@ -11,5 +11,5 @@ redirect_from:
 
 Curriculum Vitae
 ======
-[Download CV (PDF)]({{ '/files/cv%20(2).pdf' | relative_url }})
+[Download CV (PDF)]({{ '/files/cv%20(3).pdf' | relative_url }})
 
